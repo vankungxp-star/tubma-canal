@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="refresh" content="300">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>รวมข้อมูลลุ่มน้ำทับมา จ.ระยอง</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Segoe UI", sans-serif;
+      background-color: #1f2a44;
+      background-image: url("https://www.transparenttextures.com/patterns/denim.png");
+      color: #f0f0f0;
+    }
+
+    .navbar {
+      background-color: #2c3e50;
+      color: white;
+      padding: 15px;
+      text-align: center;
+      font-size: 22px;
+      font-weight: bold;
+    }
+
+    main {
+      padding: 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    .accordion {
+      background-color: #34495e;
+      color: #ecf0f1;
+      cursor: pointer;
+      padding: 15px 20px;
+      width: 100%;
+      border: none;
+      text-align: left;
+      outline: none;
+      font-size: 18px;
+      margin-top: 10px;
+      border-radius: 8px;
+      transition: background 0.3s;
+    }
+
+    .accordion:hover, .accordion.active {
+      background-color: #3d5a73;
+    }
+
+    .panel {
+      padding: 0 20px 20px;
+      background-color: #2c3e50;
+      display: none;
+      overflow: hidden;
+      border-radius: 0 0 8px 8px;
+      margin-bottom: 20px;
+    }
+
+    img {
+      width: 100%;
+      border-radius: 5px;
+      margin-top: 10px;
+    }
+
+    iframe {
+      width: 100%;
+      height: 600px;
+      border: none;
+      border-radius: 5px;
+      margin-top: 10px;
+    }
+
+    a.button-link {
+      display: inline-block;
+      margin-top: 15px;
+      padding: 10px 20px;
+      background-color: #3498db;
+      color: white;
+      text-decoration: none;
+      border-radius: 5px;
+      transition: background 0.2s;
+    }
+
+    a.button-link:hover {
+      background-color: #2980b9;
+    }
+
+    .footer {
+      position: fixed;
+      bottom: 10px;
+      left: 15px;
+      font-size: 14px;
+      color: #ccc;
+    }
+
+    .countdown {
+      position: fixed;
+      bottom: 10px;
+      right: 15px;
+      font-size: 14px;
+      color: #ccc;
+    }
+  </style>
+</head>
+<body>
+  <div class="navbar">
+    🌊 รวมข้อมูลลุ่มน้ำทับมา จ.ระยอง
+  </div>
+
+  <main>
+    <button class="accordion">📡 เรดาร์ฝน </button>
+    <div class="panel">
+  
+    <button class="accordion">📡 เรดาร์ฝน - ภาพนิ่ง</button>
+    <div class="panel">
+  
+    <button class="accordion">📡 TMD Radar สุวรรณภูมิ</button>
+    <div class="panel">
+      <img src="https://weather.tmd.go.th/svp/svp240_HQ_latest.gif" alt="TMD Radar Static">
+    </div>
+
+    <button class="accordion">📡 TMD Radar สมุทรสงคราม</button>
+    <div class="panel">
+    <img src="https://weather.tmd.go.th/skm/skm240_HQ_latest.gif" alt="TMD Radar Static">
+    </div>
+
+
+
+    <button class="accordion">📡 Royal Rain Radar ภาคตะวันออก </button>
+    <div class="panel">
+    <iframe src="https://file.royalrain.go.th/opendata/radar_data/cappi/?station=pluakdaeng"></iframe>
+    </div>
+
+    <button class="accordion">📡  Royal Rain Radar ระยอง </button>
+    <div class="panel">
+    <img src="https://semet.uk/latest/RYGLatest.jpg" alt="Semet Static">
+    </div>
+
+ </div>
+
+    <button class="accordion">📡 เรดาร์ฝน - ภาพเคลื่อนไหว</button>
+    <div class="panel">
+
+    <button class="accordion">📡 TMD Radar สุวรรณภูมิ </button>
+    <div class="panel">
+      <img src="https://weather.tmd.go.th/svp/svp240LoopHQ.gif" alt="TMD Radar Loop">
+    </div>
+
+    <button class="accordion">📡 TMD Radar สมุทรสงคราม</button>
+    <div class="panel">
+    <img src="https://weather.tmd.go.th/skm/skm240LoopHQ.gif" alt="TMD Radar Loop">
+    </div>
+
+    <button class="accordion">📡 Royal Rain Radar ภาคตะวันออก</button>
+    <div class="panel">
+      <a class="button-link" href="https://www.radartambon.com/%E0%B9%80%E0%B8%A3%E0%B8%94%E0%B8%B2%E0%B8%A3%E0%B8%9D%E0%B8%99%E0%B8%AB%E0%B8%A5%E0%B8%A7%E0%B8%87/pdg_tb" target="_blank">เปิด กรมฝนหลวง Radar ภาคตะวันออก - ภาพเคลื่อนไหว ในแท็บใหม่</a>
+    </div>
+
+
+    <button class="accordion">📡  Royal Rain Radar ระยอง </button>
+    <div class="panel">
+      <img src="https://semet.uk/loop/RYGLoop.gif" alt="Semet Loop">
+    </div>
+
+      </div>
+       </div>
+
+
+    <button class="accordion">💧 WATER & RAIN LEVEL </button>
+    <div class="panel">
+
+
+    <button class="accordion">💧 ระดับน้ำคลองทับมา</button>
+    <div class="panel">
+      <iframe src="https://hyd-app.rid.go.th/hydro6h.html"></iframe>
+    </div>
+
+    <button class="accordion">🌊 สำนักงานทรัพยากรน้ำแห่งชาติ
+    </button>
+    <div class="panel">
+      <iframe src="https://nationalthaiwater.onwr.go.th/rainfall"></iframe>
+    </div>
+
+    <button class="accordion">🌧️ คลังข้อมูลน้ำแห่งชาติ </button>
+    <div class="panel">
+      <a class="button-link" href="https://rayong.thaiwater.net/rainfall" target="_blank">เปิด คลังข้อมูลน้ำแห่งชาติ ในแท็บใหม่</a>
+    </div>
+
+        <button class="accordion">🌊 Radar 4 Flood </button>
+    <div class="panel">
+      <a class="button-link" href="https://ryradar4flood.eng.ku.ac.th/r4fry/login.php" target="_blank">เปิด Radar 4 Flood ในแท็บใหม่</a>
+    </div>
+
+          </div>
+
+
+    <button class="accordion">🌊 ระดับน้ำทะเล น้ำขึ้นน้ำลง ปี2568 - 2025 </button>
+    <div class="panel">
+
+    <button class="accordion">🌊 เดือนกรกฏาคม</button>
+    <div class="panel">
+      <iframe src="https://img5.pic.in.th/file/secure-sv1/07-68.jpg"></iframe>
+    </div>
+
+    <button class="accordion">🌊 เดือนสิงหาคม</button>
+    <div class="panel">
+      <iframe src="https://img2.pic.in.th/pic/08-68.jpg"></iframe>
+    </div>
+
+    <button class="accordion">🌊 เดือนกันยายน</button>
+    <div class="panel">
+      <iframe src="https://img5.pic.in.th/file/secure-sv1/09-68.jpg"></iframe>
+    </div>
+
+    <button class="accordion">🌊 เดือนตุลาคม</button>
+    <div class="panel">
+      <iframe src="https://img2.pic.in.th/pic/10-68.jpg"></iframe>
+    </div>
+
+    <button class="accordion">🌊 เดือนพฤษจิกายน</button>
+    <div class="panel">
+      <iframe src="https://img5.pic.in.th/file/secure-sv1/11-68.jpg"></iframe>
+    </div>
+
+    <button class="accordion">🌊 เดือนธันวาคม</button>
+    <div class="panel">
+      <iframe src="https://img2.pic.in.th/pic/12-68.jpg"></iframe>
+    </div>
+
+
+               </div>
+
+
+    <button class="accordion">📷 กล้องวงจรปิดชายทะเลระยอง</button>
+    <div class="panel">
+      <h3>สาธารณสุข PMY</h3>
+      <iframe src="https://coastalradar.gistda.or.th/cctvlive/153740451252623587407017825114242711603/live.html"></iframe>
+
+      <h3>ลานหินขาวตะพง</h3>
+      <iframe src="https://coastalradar.gistda.or.th/cctvlive/100352499133831682028641249087836640405/live.html"></iframe>
+
+      <h3>หาดพยูน บ้านฉาง</h3>
+      <iframe src="https://coastalradar.gistda.or.th/cctvlive/106503982638575697228475930513862621829/live.html"></iframe>
+
+      <h3>แหลมแม่พิมพ์ แกลง</h3>
+      <iframe src="https://coastalradar.gistda.or.th/cctvlive/116185462407234580845451996571834281111/live.html"></iframe>
+
+
+
+    </div>
+  </main>
+
+  <div class="footer">รังสรรค์CODEด้วยCHATGPTจากภาพในจินตนาการของข้าพเจ้า ช่างจิ๊ป คลีนิคแมค 0816838890 Line ID : jiiib_clinicmac <br>
+ในนามของชมรมเพื่อนเตือนภัยจังหวัดระยอง เพื่อใช้ประโยชน์ในกิจการด้านภัยพิบัติลุ่มน้ำทับมา จังหวัดระยอง <br>
+ข้าพเจ้าจัดสร้างและเผยแพร่โดยมิได้หวังผลในเชิงพาณิชย์หรือแสวงหาผลประโยชน์และรายได้</div>
+  <div class="countdown">🔄 รีเฟรชใน <span id="countdown">5:00</span></div>
+
+  <script>
+    let seconds = 300;
+    const countdownEl = document.getElementById("countdown");
+    setInterval(() => {
+      seconds--;
+      const min = Math.floor(seconds / 60);
+      const sec = seconds % 60;
+      countdownEl.textContent = `${min}:${sec.toString().padStart(2, '0')}`;
+    }, 1000);
+
+    const acc = document.querySelectorAll(".accordion");
+    acc.forEach(btn => {
+      btn.addEventListener("click", function () {
+        this.classList.toggle("active");
+        const panel = this.nextElementSibling;
+        panel.style.display = (panel.style.display === "block") ? "none" : "block";
+      });
+    });
+  </script>
+</body>
+</html>
